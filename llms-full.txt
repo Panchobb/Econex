@@ -355,7 +355,7 @@ URL: https://econex.com.ar/servicios/climatizacion-y-refrigeracion.html
 
 # Mantenimiento e instalación de aire acondicionado y refrigeración
 
- Actualizado en octubre de 2026
+ Actualizado en noviembre de 2026
 
  Econex instala, mantiene y repara equipos de aire acondicionado y de refrigeración para instituciones de salud, empresas, comercios e industrias en Ciudad de Buenos Aires y Gran Buenos Aires. Trabajamos con equipos split, cassette, piso-techo y sistemas centrales, con mantenimiento preventivo programado y atención de fallas. Somos service multimarca: trabajamos con equipos LG, Carrier, York, BGH, Surrey y otras marcas.
 
@@ -453,7 +453,7 @@ URL: https://econex.com.ar/servicios/mantenimiento-electrico.html
 
 # Mantenimiento e instalaciones eléctricas para empresas e instituciones
 
- Actualizado en octubre de 2026
+ Actualizado en noviembre de 2026
 
  Econex hace instalaciones, adecuaciones y reparaciones eléctricas en oficinas, comercios, pymes, industrias, sanatorios y laboratorios de Ciudad de Buenos Aires y Gran Buenos Aires. Incluye adecuación de redes para equipamiento médico, circuitos dedicados, iluminación y mediciones de puesta a tierra, según la reglamentación de la Asociación Electrotécnica Argentina (AEA).
 
@@ -532,7 +532,7 @@ URL: https://econex.com.ar/servicios/tableros-electricos.html
 
 # Diseño, armado y mantenimiento de tableros eléctricos
 
- Actualizado en octubre de 2026
+ Actualizado en noviembre de 2026
 
  Econex diseña, arma, reforma y mantiene tableros eléctricos a medida: tableros generales y seccionales, de potencia, de comando y de distribución de energía, para plantas industriales, edificios, comercios e instituciones de salud en Ciudad de Buenos Aires y Gran Buenos Aires.
 
@@ -606,7 +606,7 @@ URL: https://econex.com.ar/servicios/mantenimiento-preventivo.html
 
 # Planes de mantenimiento preventivo de climatización y electricidad
 
- Actualizado en octubre de 2026
+ Actualizado en noviembre de 2026
 
  Econex ofrece planes de mantenimiento preventivo para instituciones y empresas que combinan climatización, refrigeración, instalaciones eléctricas y tableros en un solo servicio. Incluyen visitas programadas, un informe técnico por visita y atención prioritaria ante fallas.
 
@@ -679,7 +679,7 @@ URL: https://econex.com.ar/mantenimiento-integral-tercerizado.html
 
  Tu área de mantenimiento, sin personal propio. Un técnico fijo, un cronograma preventivo y un abono mensual previsible.
 
- Actualizado en octubre de 2026
+ Actualizado en noviembre de 2026
 
  Econex funciona como el área de mantenimiento de tu empresa. Un técnico fijo de Econex va a tu planta o edificio una jornada por semana, en un día y horario acordados, y cumple un cronograma de mantenimiento preventivo que cubre climatización, instalación eléctrica, red contra incendios, maquinaria y tareas edilicias. Pagás un abono por las horas contratadas, sin sumar personal a tu nómina. Los trabajos correctivos que exceden la cobertura preventiva se presupuestan por separado.
 
@@ -752,6 +752,9 @@ Nos avisás y coordinamos la reparación como un trabajo correctivo, con su pres
 ### ¿Qué mantenimiento hacen sobre las máquinas?
 Incluimos el mantenimiento preventivo de la maquinaria dentro del cronograma general. El alcance depende de cada equipo y lo definimos en el relevamiento: consultanos por las máquinas de tu planta.
 
+### ¿Es lo mismo que facility management?
+Se parece. El facility management abarca el mantenimiento técnico del edificio y otros servicios. Con Econex tercerizás la parte técnica: climatización, electricidad, red contra incendios, maquinaria y tareas edilicias. Es lo que muchas empresas llaman mantenimiento edilicio, mantenimiento de edificios o mantenimiento de planta.
+
 ### ¿Sirve para clínicas y sanatorios?
 Sí, para las áreas generales y la infraestructura del edificio: climatización, electricidad, red contra incendios y tareas edilicias. No hacemos mantenimiento en quirófanos, terapias intensivas ni áreas de internación.
 
@@ -814,7 +817,7 @@ URL: https://econex.com.ar/aire-acondicionado-hogar.html
 
  Instalación de split, service, carga de gas y reparación a domicilio en zona norte, CABA y GBA. Presupuesto por escrito.
 
- Actualizado en octubre de 2026
+ Actualizado en noviembre de 2026
 
  Econex hace service, instalación, carga de gas y reparación de aire acondicionado a domicilio en Ciudad de Buenos Aires y Gran Buenos Aires. Nuestra base está en Victoria, San Fernando, cerca de Tigre, San Isidro y Vicente López. Somos service multimarca (LG, Carrier, York, BGH, Surrey y otras marcas) y desde 2020 llevamos más de 100 equipos instalados y mantenidos, en hogares, sanatorios y empresas. Cada trabajo empieza con un presupuesto por escrito.
 
