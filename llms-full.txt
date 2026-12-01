@@ -88,86 +88,26 @@ Muchas empresas empiezan con un trabajo puntual y, cuando ven el orden y los inf
 
  Ver servicios 
 
-## Especialidades que cubre el plan
-Cada especialidad se contrata dentro del plan o como trabajo puntual, siempre con el mismo equipo técnico y el mismo estándar.
+## Del relevamiento al informe técnico
 
-### Climatización y refrigeración industrial
+- 
+### Relevamiento
+Recorremos la planta o el edificio e inventariamos equipos, tableros y circuitos, con su estado.
 
- Mantenimiento, instalación y reparación de equipos de clima y frío de gran porte para industrias, empresas y comercios.
+- 
+### Plan por escrito
+Te enviamos el cronograma, las frecuencias de cada tarea y el abono mensual.
 
-- Roof-top, VRF y equipos centrales
-- Salas técnicas y cámaras de frío
+- 
+### Visitas programadas
+Cumplimos el cronograma en los horarios acordados, sin frenar tu operación.
 
-### Mantenimiento e instalaciones eléctricas
-
- Instalaciones, adecuaciones y reparaciones eléctricas para plantas, depósitos, edificios corporativos y comercios.
-
-- Adecuación a normativa AEA
-- Redes para equipamiento médico
-- Medición de puesta a tierra
-
-### Tableros eléctricos
-
- Diseño, armado y reforma de tableros de potencia, comando y distribución a medida.
-
-- Tableros seccionales y generales
-- Comando y automatización
-- Corrección del factor de potencia
-
-## Por qué conviene el mantenimiento preventivo
-En una planta, una falla de clima o de energía frena la producción, arruina mercadería o deja sin servicio a un sector entero. El preventivo encuentra esos puntos antes de que fallen.
-
- Aspecto Plan preventivo Solo correctivo
-
- Cuándo Visitas programadas según un cronograma Cuando aparece una falla
-
- Objetivo Evitar paradas, cuidar el consumo y la vida útil de los equipos Recuperar el funcionamiento lo antes posible
-
- Costo Abono mensual previsible Imprevisto, y en general más alto: urgencias, repuestos y horas perdidas
-
- Registro Informe por visita e historial técnico de cada equipo Lo que recuerde cada técnico
-
- Ideal para Plantas, edificios y comercios con muchos equipos o servicios críticos Un problema puntual en una instalación chica
-
-## Trabajamos donde una falla cuesta caro
-Nacimos en el rubro eléctrico. Hoy mantenemos plantas, edificios e instituciones con equipos de alto valor.
-
-### Industria, logística y empresas
-
-- Plantas industriales: Tableros de potencia y comando, distribución de energía, naves y salas técnicas.
-
-- Depósitos y centros logísticos: Cámaras de frío, iluminación, tableros y climatización de oficinas.
-
-- Edificios corporativos y oficinas: Equipos centrales, VRF y roof-top, y adecuaciones eléctricas.
-
-- Comercios y gastronomía: Climatización de salón, refrigeración comercial y circuitos dedicados.
-
-### Instituciones de salud
-
-- Sanatorios y clínicas: Climatización de áreas generales y redes eléctricas para equipamiento médico.
-
-- Laboratorios: Temperatura estable para equipos y reactivos, con tableros y circuitos dedicados.
-
-- Centros de diagnóstico: Infraestructura eléctrica y clima para salas de equipos.
-
-## Un caso real: el mantenimiento de planta de ITT Bornemann
-
- ITT Bornemann tercerizó con Econex el mantenimiento de sus edificios. Un técnico fijo va una jornada por semana y cumple el cronograma preventivo; nuestro ingeniero se ocupa de la red contra incendios.
-
-- Aires acondicionados
-- Instalación eléctrica y tableros
-- Red contra incendios
-- Maquinaria
-- Edificio: techos, canaletas y goteras
-
- Quiero algo así para mi plantaVer cómo funciona
-
- ITT Bornemann: no suma personal de mantenimiento a su nómina: paga un abono por las horas contratadas y los correctivos que exceden la cobertura preventiva se presupuestan por separado.
-
- Caso real · Empresa industrial
+- 
+### Informe y prioridad
+Después de cada visita, un informe con hallazgos y recomendaciones. Ante una falla, tenés prioridad.
 
 ## Confían en Econex
-Industrias, empresas e instituciones de salud que mantienen sus instalaciones con nosotros.
+Industrias, empresas e instituciones de salud que mantienen sus instalaciones con nosotros. Ver el caso de ITT Bornemann.
 
 ### Salud
 
@@ -187,75 +127,8 @@ Industrias, empresas e instituciones de salud que mantienen sus instalaciones co
 - 
 - 
 
-## Del relevamiento al informe técnico
-
-- 
-### Relevamiento
-Recorremos la planta o el edificio e inventariamos equipos, tableros y circuitos, con su estado.
-
-- 
-### Plan por escrito
-Te enviamos el cronograma, las frecuencias de cada tarea y el abono mensual.
-
-- 
-### Visitas programadas
-Cumplimos el cronograma en los horarios acordados, sin frenar tu operación.
-
-- 
-### Informe y prioridad
-Después de cada visita, un informe con hallazgos y recomendaciones. Ante una falla, tenés prioridad.
-
-## Trabajos de nuestro equipo
-Fotos reales de mantenimientos y obras de Econex: tableros, climatización, trabajos en altura y espacios terminados.
-
-## Calidad, orden y transparencia en cada visita
-
-### Un solo responsable técnico
-Climatización, refrigeración, electricidad y tableros con el mismo equipo. No coordinás tres proveedores distintos.
-
-### Todo por escrito
-Cada plan empieza con un relevamiento y una propuesta detallada, y cada visita termina con un informe.
-
-### Experiencia en entornos críticos
-Trabajamos en plantas industriales, sanatorios y laboratorios, donde la continuidad del servicio es obligatoria.
-
-### Normativa al día
-Instalaciones eléctricas según la reglamentación de la Asociación Electrotécnica Argentina (AEA) y buenas prácticas en el manejo de gases refrigerantes.
-
-### Respaldo de Grupo Nexo
-Somos parte del grupo que da soporte técnico a instituciones de salud en Argentina, Chile y Estados Unidos, junto a Nexolibre y MITLabs.
-
-## Qué es Econex
-
- Econex SRL es una empresa argentina de mantenimiento de planta para empresas, industrias e instituciones. Su servicio principal es el plan de mantenimiento preventivo: visitas programadas, informe técnico por visita y prioridad ante fallas para la climatización, la instalación eléctrica y los tableros de una planta o un edificio. También ofrece un técnico fijo semanal (mantenimiento integral tercerizado) y trabajos puntuales de climatización industrial y comercial, electricidad y tableros.
-
- Trabaja en la Ciudad de Buenos Aires y el Gran Buenos Aires, con base en Victoria, San Fernando. No hace trabajos domiciliarios. Forma parte de Grupo Nexo, junto a Nexolibre y MITLabs. Entre sus clientes están Investigaciones Médicas, Sanatorio Delta, OSECAC, AMFFA Salud, Nexolibre, ITT Bornemann, Daewoo, Staco, Bedson, Baggio, Newcom y Pilará.
-
- Razón social: Econex SRL, desde 2020
-
- Servicio principal: Mantenimiento de planta con planes preventivos
-
- Especialidades: Climatización industrial, electricidad y tableros
-
- Clientes: Empresas, industrias e instituciones de salud (no particulares)
-
- Equipos de clima: Más de 100 instalados y mantenidos
-
- Dirección: Alfredo Palacios 1136, Victoria, San Fernando
-
- Zona: CABA y Gran Buenos Aires
-
- WhatsApp: +54 9 11 6741-0993
-
- Email: contacto@econex.com.ar
-
- Grupo: Grupo Nexo
-
 ## Preguntas frecuentes
 Ver todas las preguntas
-
-### ¿Qué es el mantenimiento de planta?
-Es el conjunto de tareas que mantienen en funcionamiento las instalaciones de una fábrica, un depósito o un edificio de empresa: climatización y refrigeración, instalación eléctrica, tableros, y tareas edilicias. Puede ser preventivo (programado para evitar fallas) o correctivo (cuando la falla ya ocurrió). Econex lo ofrece como un plan anual con visitas programadas e informe técnico por visita.
 
 ### ¿Qué incluye un plan de mantenimiento de planta de Econex?
 Un relevamiento inicial de equipos, tableros y circuitos; un cronograma con la frecuencia de cada tarea según el uso y la criticidad; visitas programadas con limpieza, controles, mediciones y ajustes; un informe técnico después de cada visita con hallazgos y recomendaciones; y atención prioritaria ante fallas.
@@ -263,23 +136,11 @@ Un relevamiento inicial de equipos, tableros y circuitos; un cronograma con la f
 ### ¿Cuánto cuesta un plan de mantenimiento preventivo?
 Depende de la cantidad y el tipo de equipos e instalaciones, de la frecuencia de visitas y de la ubicación. Después del relevamiento te enviamos por escrito una propuesta con un abono mensual fijo. Los trabajos correctivos que exceden el plan se presupuestan por separado.
 
-### ¿Qué diferencia hay entre el plan preventivo y el técnico fijo?
-Con el plan preventivo, Econex va en las fechas del cronograma a mantener climatización, electricidad y tableros. Con el mantenimiento integral tercerizado, un técnico fijo va una jornada por semana y además cubre red contra incendios, maquinaria y tareas edilicias: funciona como tu área de mantenimiento.
-
-### ¿Qué equipos de climatización mantienen?
-Equipos de uso comercial e industrial: roof-top, sistemas VRF, equipos centrales, cassettes y piso-techo de oficinas y locales, climatización de salas técnicas y equipos de refrigeración comercial. Somos multimarca.
-
 ### ¿Trabajan para casas particulares?
 No. Econex trabaja solo con empresas, industrias, comercios e instituciones. No hacemos instalaciones ni service de aire acondicionado domiciliario.
 
 ### ¿En qué zonas trabajan?
 Trabajamos en Ciudad de Buenos Aires y Gran Buenos Aires. Nuestra base está en Victoria, San Fernando, así que llegamos rápido a la zona norte y a los parques industriales cercanos: San Fernando, Tigre, San Isidro y Vicente López. Para plantas en otras localidades, consultanos y lo evaluamos según el alcance.
-
-### ¿Trabajan con sanatorios, clínicas y laboratorios?
-Sí. Hacemos mantenimiento eléctrico y de climatización en sanatorios y laboratorios, incluida la adecuación de redes eléctricas para equipamiento médico, coordinando los trabajos para no interrumpir la atención.
-
-### ¿Con qué clientes trabajan?
-Entre nuestros clientes están Investigaciones Médicas, Sanatorio Delta, OSECAC, AMFFA Salud, Nexolibre, ITT Bornemann, Daewoo, Staco, Bedson, Baggio, Newcom y Pilará.
 
 ### ¿Cómo pido un relevamiento?
 Completá el formulario de contacto o escribinos por WhatsApp al +54 9 11 6741-0993. Contanos qué tipo de establecimiento es, la ubicación y qué instalaciones tiene. Coordinamos una visita de relevamiento y te enviamos un plan por escrito.
@@ -1044,6 +905,52 @@ Transparencia, innovación, disciplina y respeto, en cada presupuesto y en cada 
 
 - +54 9 11 6741-0993
 - contacto@econex.com.ar
+
+## Calidad, orden y transparencia en cada visita
+
+### Un solo responsable técnico
+Climatización, refrigeración, electricidad y tableros con el mismo equipo. No coordinás tres proveedores distintos.
+
+### Todo por escrito
+Cada plan empieza con un relevamiento y una propuesta detallada, y cada visita termina con un informe.
+
+### Experiencia en entornos críticos
+Trabajamos en plantas industriales, sanatorios y laboratorios, donde la continuidad del servicio es obligatoria.
+
+### Normativa al día
+Instalaciones eléctricas según la reglamentación de la Asociación Electrotécnica Argentina (AEA) y buenas prácticas en el manejo de gases refrigerantes.
+
+### Respaldo de Grupo Nexo
+Somos parte del grupo que da soporte técnico a instituciones de salud en Argentina, Chile y Estados Unidos, junto a Nexolibre y MITLabs.
+
+## Trabajos de nuestro equipo
+Fotos reales de mantenimientos y obras de Econex: tableros, climatización, trabajos en altura y espacios terminados.
+
+## Qué es Econex
+
+ Econex SRL es una empresa argentina de mantenimiento de planta para empresas, industrias e instituciones. Su servicio principal es el plan de mantenimiento preventivo: visitas programadas, informe técnico por visita y prioridad ante fallas para la climatización, la instalación eléctrica y los tableros de una planta o un edificio. También ofrece un técnico fijo semanal (mantenimiento integral tercerizado) y trabajos puntuales de climatización industrial y comercial, electricidad y tableros.
+
+ Trabaja en la Ciudad de Buenos Aires y el Gran Buenos Aires, con base en Victoria, San Fernando. No hace trabajos domiciliarios. Forma parte de Grupo Nexo, junto a Nexolibre y MITLabs. Entre sus clientes están Investigaciones Médicas, Sanatorio Delta, OSECAC, AMFFA Salud, Nexolibre, ITT Bornemann, Daewoo, Staco, Bedson, Baggio, Newcom y Pilará.
+
+ Razón social: Econex SRL, desde 2020
+
+ Servicio principal: Mantenimiento de planta con planes preventivos
+
+ Especialidades: Climatización industrial, electricidad y tableros
+
+ Clientes: Empresas, industrias e instituciones de salud (no particulares)
+
+ Equipos de clima: Más de 100 instalados y mantenidos
+
+ Dirección: Alfredo Palacios 1136, Victoria, San Fernando
+
+ Zona: CABA y Gran Buenos Aires
+
+ WhatsApp: +54 9 11 6741-0993
+
+ Email: contacto@econex.com.ar
+
+ Grupo: Grupo Nexo
 
 ## Coordinemos un relevamiento de tu planta
 Recorremos tu planta o edificio, inventariamos equipos, tableros e instalaciones, y te enviamos por escrito un plan de mantenimiento con frecuencias, alcance y abono mensual.
