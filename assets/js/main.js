@@ -39,20 +39,27 @@
   var form = document.getElementById("quote-form");
   if (form) {
     var status = document.getElementById("form-status");
+    // Preselecciona el servicio según el enlace (contacto.html?servicio=plan)
+    var key = new URLSearchParams(window.location.search).get("servicio");
+    if (key) {
+      var opt = form.querySelector('#f-servicio option[data-key="' + key.replace(/[^a-z]/g, "") + '"]');
+      if (opt) opt.selected = true;
+    }
     var build = function () {
       var d = new FormData(form);
       var lines = [
-        "Hola Econex, quiero pedir un presupuesto.",
+        "Hola Econex, quiero pedir un relevamiento o presupuesto.",
         "Nombre: " + (d.get("nombre") || ""),
         d.get("empresa") ? "Empresa / institución: " + d.get("empresa") : "",
         "Servicio: " + (d.get("servicio") || ""),
+        d.get("tipo") ? "Establecimiento: " + d.get("tipo") : "",
         d.get("localidad") ? "Localidad: " + d.get("localidad") : "",
         d.get("telefono") ? "Teléfono: " + d.get("telefono") : "",
         d.get("email") ? "Email: " + d.get("email") : "",
         "",
         String(d.get("mensaje") || "")
       ];
-      return lines.filter(function (l, i) { return l !== "" || i === 7; }).join("\n");
+      return lines.filter(function (l, i) { return l !== "" || i === 8; }).join("\n");
     };
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
@@ -65,6 +72,7 @@
         if (!ok && !bad) bad = el;
       };
       check("f-nombre", "e-nombre", "Escribí tu nombre para saber a quién responder.");
+      if (document.getElementById("f-empresa")) check("f-empresa", "e-empresa", "Escribí el nombre de la empresa o institución. Trabajamos solo con empresas.");
       check("f-email", "e-email", "Revisá el email: falta la @ o el dominio.");
       check("f-msg", "e-msg", "Contanos qué necesitás, aunque sea en una línea.");
       if (bad) { bad.focus(); return; }
@@ -72,7 +80,7 @@
       var msg = build();
       var url = via === "wa"
         ? "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg)
-        : "mailto:contacto@econex.com.ar?subject=" + encodeURIComponent("Pedido de presupuesto") + "&body=" + encodeURIComponent(msg);
+        : "mailto:contacto@econex.com.ar?subject=" + encodeURIComponent("Pedido de relevamiento / presupuesto") + "&body=" + encodeURIComponent(msg);
       if (window.dataLayer) window.dataLayer.push({ event: "generate_lead", channel: via, service: form.servicio.value });
       window.open(url, "_blank", "noopener") || (window.location.href = url);
       if (status) status.textContent = via === "wa"

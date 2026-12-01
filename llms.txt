@@ -1,28 +1,25 @@
 # Econex
 
-> Econex SRL es una empresa argentina de mantenimiento técnico para instituciones y empresas: climatización y aire acondicionado, instalaciones eléctricas y tableros eléctricos. Trabaja en Ciudad de Buenos Aires y Gran Buenos Aires, con foco en sanatorios, clínicas y laboratorios. Forma parte de Grupo Nexo (junto a Nexolibre y MITLabs).
+> Econex SRL es una empresa argentina de mantenimiento de planta para empresas, industrias e instituciones. Su servicio principal son los planes de mantenimiento preventivo de planta (climatización y refrigeración industrial, instalación eléctrica y tableros, con visitas programadas, informe técnico por visita y prioridad ante fallas). Trabaja en Ciudad de Buenos Aires y Gran Buenos Aires. No hace trabajos domiciliarios. Forma parte de Grupo Nexo (junto a Nexolibre y MITLabs).
 
 Contacto: WhatsApp y teléfono +54 9 11 6741-0993, email contacto@econex.com.ar, formulario https://econex.com.ar/contacto.html
 Dirección: Alfredo Palacios 1136, Victoria (CP 1644), San Fernando, provincia de Buenos Aires (https://maps.app.goo.gl/mrSBR9cGimJLiuqK8)
 Cobertura: Ciudad de Buenos Aires y Gran Buenos Aires, incluida la zona norte (San Fernando, Tigre, San Isidro, Vicente López).
-Clientes: Investigaciones Médicas, Sanatorio Delta, OSECAC, AMFFA Salud, Nexolibre, ITT Bornemann, Daewoo, Staco, Bedson, Baggio, Newcom, Pilará, además de hogares.
-Aire acondicionado: desde 2020, más de 100 equipos instalados y mantenidos. Service multimarca: LG, Carrier, York, BGH, Surrey y otras marcas.
+Clientes: Investigaciones Médicas, Sanatorio Delta, OSECAC, AMFFA Salud, Nexolibre, ITT Bornemann, Daewoo, Staco, Bedson, Baggio, Newcom, Pilará. Solo empresas, industrias, comercios e instituciones (no particulares).
+Desde 2020. Más de 100 equipos de climatización instalados y mantenidos. Multimarca.
 
-## Servicios
-- [Climatización y refrigeración](https://econex.com.ar/servicios/climatizacion-y-refrigeracion.html): Instalación, mantenimiento preventivo y reparación de aire acondicionado y equipos de frío.
-- [Mantenimiento e instalaciones eléctricas](https://econex.com.ar/servicios/mantenimiento-electrico.html): Instalaciones, adecuaciones y reparaciones eléctricas para edificios, oficinas, comercios y plantas.
+## Servicio principal: mantenimiento de planta
+- [Mantenimiento de planta: planes de mantenimiento preventivo](https://econex.com.ar/servicios/mantenimiento-preventivo.html): Econex ofrece planes de mantenimiento de planta para empresas, industrias e instituciones de Ciudad de Buenos Aires y Gran Buenos Aires. Un plan combina climatización y refrigeración, instalación eléctrica y tableros en un solo servicio: relevamiento inicial, cronograma de tareas según la criticidad de cada instalación, visitas programadas, un informe técnico por visita y atención prioritaria ante fallas, por un abono mensual fijo. Los correctivos que exceden el plan se presupuestan por separado.
+- [Mantenimiento integral tercerizado con técnico fijo](https://econex.com.ar/mantenimiento-integral-tercerizado.html): Econex funciona como el área de mantenimiento de la empresa. Técnico fijo con jornada semanal, cronograma preventivo de climatización, electricidad, red contra incendios, maquinaria y edificio, abono mensual. Los correctivos que exceden la cobertura preventiva se presupuestan por separado.
+
+## Especialidades (dentro del plan o como trabajo puntual)
+- [Climatización y refrigeración industrial](https://econex.com.ar/servicios/climatizacion-y-refrigeracion.html): Mantenimiento, instalación y reparación de equipos de clima y frío de gran porte para industrias, empresas y comercios.
+- [Mantenimiento e instalaciones eléctricas](https://econex.com.ar/servicios/mantenimiento-electrico.html): Instalaciones, adecuaciones y reparaciones eléctricas para plantas, depósitos, edificios corporativos y comercios.
 - [Tableros eléctricos](https://econex.com.ar/servicios/tableros-electricos.html): Diseño, armado y reforma de tableros de potencia, comando y distribución a medida.
-- [Planes de mantenimiento preventivo](https://econex.com.ar/servicios/mantenimiento-preventivo.html): Un plan anual con visitas programadas, informes técnicos y prioridad ante urgencias.
-
-## Mantenimiento integral para empresas
-- [Mantenimiento integral tercerizado](https://econex.com.ar/mantenimiento-integral-tercerizado.html): Econex funciona como el área de mantenimiento de la empresa. Técnico fijo con jornada semanal, cronograma preventivo de climatización, electricidad, red contra incendios, maquinaria y edificio, abono mensual. Los correctivos que exceden la cobertura preventiva se presupuestan por separado.
-
-## Para hogares
-- [Service e instalación de aire acondicionado para tu casa](https://econex.com.ar/aire-acondicionado-hogar.html): service, limpieza, instalación de split, carga de gas y reparación a domicilio, multimarca, en zona norte, CABA y GBA, con presupuesto por escrito.
 
 ## Sectores
+- Plantas industriales, depósitos y centros logísticos, edificios corporativos y oficinas, comercios y gastronomía.
 - [Instituciones de salud](https://econex.com.ar/instituciones-de-salud.html): sanatorios, clínicas, laboratorios y centros de diagnóstico.
-- Empresas y oficinas, industrias y plantas, comercios y gastronomía, edificios e instituciones.
 
 ## Más información
 - [Preguntas frecuentes](https://econex.com.ar/preguntas-frecuentes.html)
